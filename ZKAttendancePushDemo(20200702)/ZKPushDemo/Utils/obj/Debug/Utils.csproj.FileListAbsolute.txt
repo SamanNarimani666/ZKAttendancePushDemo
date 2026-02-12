@@ -1,0 +1,34 @@
+D:\项目-安防接口Demo\ZKPushDemo\Utils\bin\Debug\Utils.dll.config
+D:\项目-安防接口Demo\ZKPushDemo\Utils\bin\Debug\Utils.dll
+D:\项目-安防接口Demo\ZKPushDemo\Utils\bin\Debug\Utils.pdb
+D:\项目-安防接口Demo\ZKPushDemo\Utils\obj\Debug\Utils.csprojAssemblyReference.cache
+D:\项目-安防接口Demo\ZKPushDemo\Utils\obj\Debug\Utils.csproj.CoreCompileInputs.cache
+D:\项目-安防接口Demo\ZKPushDemo\Utils\obj\Debug\Utils.dll
+D:\项目-安防接口Demo\ZKPushDemo\Utils\obj\Debug\Utils.pdb
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.dll.config
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.dll
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.pdb
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.csproj.CoreCompileInputs.cache
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.dll
+D:\项目-安防接口Demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\bin\Debug\Utils.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.csproj.CoreCompileInputs.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Utils\obj\Debug\Utils.csprojAssemblyReference.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.csproj.AssemblyReference.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.csproj.CoreCompileInputs.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\bin\Debug\Utils.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.csproj.AssemblyReference.cache
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.csproj.CoreCompileInputs.cache
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Utils\obj\Debug\Utils.pdb

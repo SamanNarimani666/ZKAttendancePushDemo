@@ -1,0 +1,25 @@
+﻿Sever Start:  2024-05-27 13:10:32:151
+
+
+Sever Receive Data:  2024-05-27 13:10:33:724
+GET /iclock/getrequest?SN=1767030620260&INFO=Ver%208.0.4.6-20221226,1,1,0,192.168.1.53,10,7,12,0,111 HTTP/1.1
+Host: 192.168.1.135:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-27 13:10:33:773
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Mon, 27 May 2024 09:40:33 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-27 13:10:33:787
+OK
+
+

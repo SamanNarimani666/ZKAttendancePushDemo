@@ -1,0 +1,140 @@
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\PushDemoAtt.exe.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\PushDemoAtt.exe
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\PushDemoAtt.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\BLL.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Model.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Utils.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Dal.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\System.Data.SQLite.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\BLL.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\BLL.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Model.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Model.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Utils.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Utils.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Dal.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\bin\Debug\Dal.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.csprojAssemblyReference.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.FormMain.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.Properties.Resources.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCAttendance.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCCommInfo.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCCreateCmd.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCDevice.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCOperateLog.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCDeviceCmd.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCSms.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCUpload.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCUser.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCErrorLog.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.UCWorkCode.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.csproj.GenerateResource.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.csproj.CoreCompileInputs.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\Attendance.csproj.CopyComplete
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\PushDemoAtt.exe
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Access\obj\Debug\PushDemoAtt.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.exe.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.exe
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\BLL.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Model.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Utils.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Dal.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\System.Data.SQLite.dll
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\BLL.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\BLL.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Model.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Model.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Utils.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Utils.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Dal.pdb
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\bin\Debug\Dal.dll.config
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.csprojAssemblyReference.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.FormMain.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.Properties.Resources.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCAttendance.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCommInfo.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCreateCmd.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDevice.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCOperateLog.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDeviceCmd.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCSms.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUpload.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUser.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCErrorLog.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.UCWorkCode.resources
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.GenerateResource.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.CoreCompileInputs.cache
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.CopyComplete
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.exe
+D:\PMO\push demo\PushDemo\Code\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\System.Data.SQLite.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.AssemblyReference.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.FormMain.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.Properties.Resources.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCAttendance.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCommInfo.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCreateCmd.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDevice.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCOperateLog.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDeviceCmd.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCSms.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUpload.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUser.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCErrorLog.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCWorkCode.resources
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.GenerateResource.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.CoreCompileInputs.cache
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.Up2Date
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.pdb
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.dll.config
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.dll
+D:\ZamanPardaz\soft\MR-Yeganeh\TA PUSH SDK-20200801-confidential C�23 for windows OS\C# demo\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\PushDemoAtt.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\System.Data.SQLite.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\BLL.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Model.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Utils.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.pdb
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\bin\Debug\Dal.dll.config
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.AssemblyReference.cache
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.FormMain.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.Properties.Resources.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCAttendance.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCommInfo.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCCreateCmd.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDevice.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCOperateLog.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCDeviceCmd.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCSms.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUpload.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCUser.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCErrorLog.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.UCWorkCode.resources
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.GenerateResource.cache
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.CoreCompileInputs.cache
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\Attendance.csproj.Up2Date
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.dll
+C:\Users\SN\Desktop\New folder (2)\AttendancePushDemo(20200702)\ZKAttendancePushDemo(20200702)\ZKPushDemo\Attendance\obj\Debug\PushDemoAtt.pdb

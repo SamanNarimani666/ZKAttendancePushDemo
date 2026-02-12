@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{844742BC-D974-4672-A35D-208FF3D9717B}|Attendance\\Attendance.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\attendance\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{844742BC-D974-4672-A35D-208FF3D9717B}|Attendance\\Attendance.csproj|solutionrelative:attendance\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{844742BC-D974-4672-A35D-208FF3D9717B}|Attendance\\Attendance.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\attendance\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{844742BC-D974-4672-A35D-208FF3D9717B}|Attendance\\Attendance.csproj|solutionrelative:attendance\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69C8FCA2-3142-4096-B815-8BB49E4C0DFF}|Dal\\DAL.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\dal\\devicecmddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69C8FCA2-3142-4096-B815-8BB49E4C0DFF}|Dal\\DAL.csproj|solutionrelative:dal\\devicecmddal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\model\\tmpbiodatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|solutionrelative:model\\tmpbiodatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\model\\tmpbiophotomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|solutionrelative:model\\tmpbiophotomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\model\\userinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52FCE7B-936B-40F6-A583-17253FA3782D}|Model\\Model.csproj|solutionrelative:model\\userinfomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\utils\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|solutionrelative:utils\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\utils\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|solutionrelative:utils\\stringextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|c:\\users\\sn\\desktop\\new folder (2)\\attendancepushdemo(20200702)\\zkattendancepushdemo(20200702)\\zkpushdemo\\utils\\ini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50BB7E24-FE4B-48AD-8694-BD3915EE3E82}|Utils\\Utils.csproj|solutionrelative:utils\\ini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Attendance\\FormMain.cs",
+              "RelativeDocumentMoniker": "Attendance\\FormMain.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Attendance\\FormMain.cs",
+              "RelativeToolTip": "Attendance\\FormMain.cs",
+              "ViewState": "AgIAAMgBAAAAAAAAAAAmwAADAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:10:50.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Attendance\\FormMain.cs",
+              "RelativeDocumentMoniker": "Attendance\\FormMain.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Attendance\\FormMain.cs [Design]",
+              "RelativeToolTip": "Attendance\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:10:28.51Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeviceCmdDal.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Dal\\DeviceCmdDal.cs",
+              "RelativeDocumentMoniker": "Dal\\DeviceCmdDal.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Dal\\DeviceCmdDal.cs",
+              "RelativeToolTip": "Dal\\DeviceCmdDal.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:57.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TmpBioDataModel.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\TmpBioDataModel.cs",
+              "RelativeDocumentMoniker": "Model\\TmpBioDataModel.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\TmpBioDataModel.cs",
+              "RelativeToolTip": "Model\\TmpBioDataModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:52.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TmpBioPhotoModel.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\TmpBioPhotoModel.cs",
+              "RelativeDocumentMoniker": "Model\\TmpBioPhotoModel.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\TmpBioPhotoModel.cs",
+              "RelativeToolTip": "Model\\TmpBioPhotoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:51.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserInfoModel.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\UserInfoModel.cs",
+              "RelativeDocumentMoniker": "Model\\UserInfoModel.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Model\\UserInfoModel.cs",
+              "RelativeToolTip": "Model\\UserInfoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:48.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tools.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\Tools.cs",
+              "RelativeDocumentMoniker": "Utils\\Tools.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\Tools.cs",
+              "RelativeToolTip": "Utils\\Tools.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAuwBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:17.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StringExtension.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\StringExtension.cs",
+              "RelativeDocumentMoniker": "Utils\\StringExtension.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\StringExtension.cs",
+              "RelativeToolTip": "Utils\\StringExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:08:14.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ini.cs",
+              "DocumentMoniker": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\Ini.cs",
+              "RelativeDocumentMoniker": "Utils\\Ini.cs",
+              "ToolTip": "C:\\Users\\SN\\Desktop\\New folder (2)\\AttendancePushDemo(20200702)\\ZKAttendancePushDemo(20200702)\\ZKPushDemo\\Utils\\Ini.cs",
+              "RelativeToolTip": "Utils\\Ini.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T05:07:40.121Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

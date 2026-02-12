@@ -1,0 +1,295 @@
+﻿Sever Start:  2024-05-22 09:05:00:088
+
+
+Sever Stop:  2024-05-22 09:05:44:846
+
+
+Sever Start:  2024-05-22 09:05:46:349
+
+
+Sever Receive Data:  2024-05-22 09:05:51:179
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:05:51:273
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:35:51 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:05:51:273
+OK
+
+
+Sever Receive Data:  2024-05-22 09:05:55:110
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:05:55:188
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:35:55 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:05:55:205
+OK
+
+
+Sever Receive Data:  2024-05-22 09:05:58:134
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:05:58:212
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:35:58 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:05:58:212
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:02:221
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:02:300
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:02 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:02:300
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:06:062
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:06:141
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:06 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:06:141
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:11:231
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:11:309
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:11 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:11:309
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:16:109
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:16:187
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:16 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:16:187
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:22:140
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:22:201
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:22 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:22:217
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:29:295
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:29:373
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:29 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:29:373
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:36:157
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:36:251
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:36 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:36:251
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:43:112
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:43:192
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:43 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:43:192
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:51:063
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:51:141
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:51 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:51:141
+OK
+
+
+Sever Receive Data:  2024-05-22 09:06:59:096
+GET /iclock/getrequest?SN=1767030620260 HTTP/1.1
+Host: 192.168.8.100:8080
+User-Agent: iClock Proxy/1.09
+Connection: close
+Accept: */*
+
+
+
+Sever Send Data:  2024-05-22 09:06:59:174
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Accept-Ranges: bytes
+Date: Wed, 22 May 2024 05:36:59 GMT
+Content-Length: 4
+
+
+
+Sever Send Data:  2024-05-22 09:06:59:174
+OK
+
+
